@@ -1,0 +1,62 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.[IDE_NAME_HERE].project.pic32cm6408pl10048-cnano-out-of-box-firmware-vscode-harmony",
+        "version": " ",
+        "displayName": "",
+        "projectName": "pic32cm6408pl10048-cnano-out-of-box-firmware-vscode-harmony",
+        "shortDescription": "This project comes preloaded on the PIC32CM6408PL10048 Curiosity Nano board and launches when the user first plugs it in. It contains three scenarios which can be alternated using a command sent through serial communication.",
+        "ide": [
+            {
+                "name": "MPLAB X",
+                "semverRange": ">=6.30.0"
+            },
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.0"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC32",
+                "semverRange": "^5.00.0"
+            }
+        ],
+        "dfp": {
+            "name": "",
+            "semverRange": ""
+        },
+        "configurator": {
+            "name": "",
+            "semverRange": ""
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "PIC32CM6408PL10048",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Amey Panse",
+        "peripherals": [],
+        "keywords": [],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
